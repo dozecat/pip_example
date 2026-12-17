@@ -1,5 +1,5 @@
 # Run one example: make -C sim/tb/pipe_example4 sim
-# Outputs: waveform.vcd, trace.json (written to this directory)
+# Outputs: waveform.vcd (written to this directory)
 
 # Module configuration
 MODULE   = pipe_example4b_tb
