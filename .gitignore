@@ -1,6 +1,5 @@
 .DS_Store
 sim/tb/*/obj_dir/
-sim/tb/*/.stamp.verilate
 sim/tb/*/waveform.vcd
 *.vcd
 *.vpd
